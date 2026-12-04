@@ -1,8 +1,8 @@
 # ✦ Hey, I'm Xypik!
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:07152E,50:123C78,100:38BDF8&height=180&section=header&text=Xypik&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Little%20ideas.%20Wild%20experiments.&descAlignY=58&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:07152E,50:123C78,100:38BDF8\&height=180\&section=header\&text=Xypik\&fontSize=65\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=35\&desc=Little%20ideas.%20Wild%20experiments.\&descAlignY=58\&descSize=16)" width="100%" /> \</p>
+<p align="center">   <img src="[https://capsule-render.vercel.app/api?type=waving&color=0:07152E,50:123C78,100:38BDF8&height=180&section=header&text=Xypik&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Little%20ideas.%20Wild%20experiments.&descAlignY=58&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:07152E,50:123C78,100:38BDF8\&height=180\&section=header\&text=Xypik\&fontSize=65\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=35\&desc=Little%20ideas.%20Wild%20experiments.\&descAlignY=58\&descSize=16)" width="100%" /> </p>
 
-\<p align="center">   \<b>A little corner of the internet where curiosity turns into code.\</b> \</p>
+<p align="center">   <b>A little corner of the internet where curiosity turns into code.</b> </p>
 
 ---
 
