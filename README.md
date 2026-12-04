@@ -44,9 +44,9 @@ I believe the best way to learn is to stay curious and keep creating.
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Every great creation starts with a little curiosity."\</i>
-\</p>
+<p align="center">
+&#x20; <i>"Every great creation starts with a little curiosity."</i>
+</p>
 
 \<p align="center">
 &#x20; 🌙 Thanks for stopping by. Keep exploring!
