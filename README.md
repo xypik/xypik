@@ -1,6 +1,6 @@
 # ✦ Hey, I'm Xypik!
 
-<img src="xypik-animation.gif" />
+<img src="xypik-animation.gif" width="800" height="auto" />
 
 <p align="center">   <b>A little corner of the internet where curiosity turns into code.</b> </p>
 
